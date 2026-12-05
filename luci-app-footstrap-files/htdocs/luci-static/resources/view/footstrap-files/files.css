@@ -58,6 +58,7 @@
 	font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 	font-size: .8125rem;
 	overflow-wrap: anywhere;
+	display: none;
 }
 
 .fsf-crumbs a { color: var(--primary-color-medium, #0069d9); text-decoration: none; }
